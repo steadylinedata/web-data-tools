@@ -6,10 +6,10 @@ This repository holds the official [MCP Registry](https://registry.modelcontextp
 
 Contact: hello@steadylinedata.com
 
-## Add all 20 tools to an MCP client
+## Add all 21 tools to an MCP client
 
 ```
-https://mcp.apify.com?tools=steadyline/ats-jobs-feed,steadyline/sec-form-d-funded-companies,steadyline/website-contact-extractor,steadyline/business-contact-record-verifier,steadyline/website-team-extractor,steadyline/email-pattern-finder,steadyline/company-name-to-domain,steadyline/website-company-profiler,steadyline/tech-stack-detector,steadyline/email-deliverability-checker,steadyline/phone-number-validator,steadyline/domain-intel,steadyline/site-discovery,steadyline/website-screenshot,steadyline/pdf-document-to-markdown,steadyline/http-request-runner,steadyline/app-store-reviews,steadyline/web-page-to-llm-context,steadyline/shopify-store-profiler,steadyline/dataset-llm-slimmer
+https://mcp.apify.com?tools=steadyline/ats-jobs-feed,steadyline/sec-form-d-funded-companies,steadyline/website-contact-extractor,steadyline/business-contact-record-verifier,steadyline/website-team-extractor,steadyline/email-pattern-finder,steadyline/company-name-to-domain,steadyline/website-company-profiler,steadyline/tech-stack-detector,steadyline/email-deliverability-checker,steadyline/phone-number-validator,steadyline/domain-intel,steadyline/site-discovery,steadyline/website-screenshot,steadyline/pdf-document-to-markdown,steadyline/http-request-runner,steadyline/app-store-reviews,steadyline/web-page-to-llm-context,steadyline/shopify-store-profiler,steadyline/dataset-llm-slimmer,steadyline/dataset-merge-dedupe
 ```
 
 Auth: sign in with Apify (OAuth) on first connect, or send `Authorization: Bearer <APIFY_TOKEN>`. A free Apify account works. Runs are billed to your Apify account at each tool's pay-per-result price. There is no Steadyline subscription.
@@ -18,7 +18,7 @@ Config files:
 
 - Cursor: [`mcp/cursor-mcp.json`](mcp/cursor-mcp.json) → `~/.cursor/mcp.json`
 - VS Code: [`mcp/vscode-mcp.json`](mcp/vscode-mcp.json) → `.vscode/mcp.json`
-- Claude Code: `claude mcp add --transport http steadyline "https://mcp.apify.com?tools=steadyline/ats-jobs-feed,steadyline/sec-form-d-funded-companies,steadyline/website-contact-extractor,steadyline/business-contact-record-verifier,steadyline/website-team-extractor,steadyline/email-pattern-finder,steadyline/company-name-to-domain,steadyline/website-company-profiler,steadyline/tech-stack-detector,steadyline/email-deliverability-checker,steadyline/phone-number-validator,steadyline/domain-intel,steadyline/site-discovery,steadyline/website-screenshot,steadyline/pdf-document-to-markdown,steadyline/http-request-runner,steadyline/app-store-reviews,steadyline/web-page-to-llm-context,steadyline/shopify-store-profiler,steadyline/dataset-llm-slimmer"`
+- Claude Code: `claude mcp add --transport http steadyline "https://mcp.apify.com?tools=steadyline/ats-jobs-feed,steadyline/sec-form-d-funded-companies,steadyline/website-contact-extractor,steadyline/business-contact-record-verifier,steadyline/website-team-extractor,steadyline/email-pattern-finder,steadyline/company-name-to-domain,steadyline/website-company-profiler,steadyline/tech-stack-detector,steadyline/email-deliverability-checker,steadyline/phone-number-validator,steadyline/domain-intel,steadyline/site-discovery,steadyline/website-screenshot,steadyline/pdf-document-to-markdown,steadyline/http-request-runner,steadyline/app-store-reviews,steadyline/web-page-to-llm-context,steadyline/shopify-store-profiler,steadyline/dataset-llm-slimmer,steadyline/dataset-merge-dedupe"`
 
 Docs: https://steadylinedata.com/mcp/
 
@@ -46,7 +46,7 @@ Official registry name: `com.steadylinedata/web-data-tools`
 | Bulk HTTP runner (optional token stats) | [http-request-runner](https://apify.com/steadyline/http-request-runner) | $0.80 / 1,000 requests |
 | Web page to LLM context (token-lean Markdown) | [web-page-to-llm-context](https://apify.com/steadyline/web-page-to-llm-context) | $1 / 1,000 pages |
 | Shopify store profiler | [shopify-store-profiler](https://apify.com/steadyline/shopify-store-profiler) | $3 / 1,000 stores |
-| Dataset LLM slimmer | [dataset-llm-slimmer](https://apify.com/steadyline/dataset-llm-slimmer) | $0.50 / 1,000 rows |
+| Dataset LLM slimmer | [dataset-llm-slimmer](https://apify.com/steadyline/dataset-llm-slimmer,steadyline/dataset-merge-dedupe) | $0.50 / 1,000 rows |
 | App Store reviews | [app-store-reviews](https://apify.com/steadyline/app-store-reviews) | from $0.30 / 1,000 reviews |
 
 A JSON HTTP API for 11 of these tools (not the team extractor or HTTP runner) is at https://api.steadylinedata.com with OpenAPI at `/openapi.yaml`. Customer access is through API marketplaces.
