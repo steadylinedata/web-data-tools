@@ -1,5 +1,7 @@
 # Steadyline Data web tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-steadylinedata-web-data-tools-ef4a5f98/badge.svg)](https://www.tensorblock.co/mcp/servers/github-steadylinedata-web-data-tools-ef4a5f98)
+
 Pay-per-result web data tools for developers and AI agents, published by [Steadyline Data](https://steadylinedata.com).
 
 This repository holds the official [MCP Registry](https://registry.modelcontextprotocol.io) manifest (`server.json`) and client config snippets. The tools themselves run as public [Apify Actors](https://apify.com/steadyline) and are exposed over Streamable HTTP by Apify's hosted MCP server. You do not install a local server.
